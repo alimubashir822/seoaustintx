@@ -25,7 +25,7 @@ export default function ContactPage() {
         />
 
         {/* Contact info bar */}
-        <section className="bg-orange-500 py-8">
+        <section className="bg-blue-700 py-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
@@ -37,13 +37,13 @@ export default function ContactPage() {
                 const Icon = item.icon;
                 return (
                   <div key={item.label} className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 bg-white/15 rounded-xl flex items-center justify-center flex-shrink-0">
                       <Icon className="w-5 h-5 text-white" />
                     </div>
                     <div>
-                      <p className="text-orange-100 text-xs font-medium">{item.label}</p>
+                      <p className="text-blue-200 text-xs font-medium">{item.label}</p>
                       {item.href ? (
-                        <a href={item.href} className="text-white font-semibold text-sm hover:text-orange-100 transition-colors">
+                        <a href={item.href} className="text-white font-semibold text-sm hover:text-orange-300 transition-colors">
                           {item.value}
                         </a>
                       ) : (
@@ -75,7 +75,7 @@ export default function ContactPage() {
                 { step: "4", title: "Custom Proposal", desc: "We'll recommend a specific package and timeline for your goals — no one-size-fits-all pricing." },
               ].map((item) => (
                 <div key={item.step} className="bg-white rounded-2xl p-6 border border-gray-100">
-                  <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-white font-bold mb-4">
+                  <div className="w-10 h-10 bg-blue-700 rounded-xl flex items-center justify-center text-white font-bold mb-4">
                     {item.step}
                   </div>
                   <h3 className="text-slate-900 mb-2">{item.title}</h3>
@@ -100,7 +100,7 @@ export default function ContactPage() {
                 "Dedicated account manager, not a ticket queue",
               ].map((item) => (
                 <div key={item} className="flex items-start gap-3 text-left p-4 bg-slate-50 rounded-xl">
-                  <CheckCircle className="w-5 h-5 text-orange-500 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
                   <p className="text-sm text-slate-700 font-medium">{item}</p>
                 </div>
               ))}

@@ -31,29 +31,29 @@ export default function PageHero({
     return (
       <>
         {parts[0]}
-        <span className="text-orange-500">{highlightedWord}</span>
+        <span className="gradient-text">{highlightedWord}</span>
         {parts[1]}
       </>
     );
   };
 
   return (
-    <section className="relative bg-slate-900 text-white pt-28 pb-16 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900" />
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-orange-500/8 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4" />
+    <section className="relative bg-trust text-white pt-28 pb-16 overflow-hidden">
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-orange-500/8 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4 pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-green-500/8 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumbs */}
         {breadcrumbs && (
-          <nav className="flex items-center gap-2 text-xs text-slate-500 mb-6">
-            <Link href="/" className="hover:text-slate-300 transition-colors">Home</Link>
+          <nav className="flex items-center gap-2 text-xs text-blue-300 mb-6">
+            <Link href="/" className="hover:text-white transition-colors">Home</Link>
             {breadcrumbs.map((crumb, i) => (
               <span key={i} className="flex items-center gap-2">
-                <span>/</span>
+                <span className="text-blue-500">/</span>
                 {i === breadcrumbs.length - 1 ? (
-                  <span className="text-slate-300">{crumb.label}</span>
+                  <span className="text-blue-100">{crumb.label}</span>
                 ) : (
-                  <Link href={crumb.href} className="hover:text-slate-300 transition-colors">
+                  <Link href={crumb.href} className="hover:text-white transition-colors">
                     {crumb.label}
                   </Link>
                 )}
@@ -64,23 +64,23 @@ export default function PageHero({
 
         <div className="max-w-3xl">
           {badge && (
-            <div className="inline-flex items-center bg-orange-500/15 border border-orange-500/30 text-orange-400 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 uppercase tracking-widest">
+            <div className="inline-flex items-center bg-white/10 border border-white/20 text-blue-100 text-xs font-bold px-4 py-1.5 rounded-full mb-5 uppercase tracking-widest backdrop-blur-sm">
               {badge}
             </div>
           )}
 
-          <h1 className="mb-5">
+          <h1 className="mb-5 text-white">
             {renderHeadline()}
           </h1>
 
-          <p className="text-lg text-slate-300 mb-8 max-w-2xl">{description}</p>
+          <p className="text-lg text-blue-100 mb-8 max-w-2xl leading-relaxed">{description}</p>
 
           {(cta || secondaryCta) && (
             <div className="flex flex-col sm:flex-row gap-4">
               {cta && (
                 <Link
                   href={cta.href}
-                  className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-semibold px-7 py-3.5 rounded-xl transition-colors shadow-lg shadow-orange-500/20"
+                  className="btn-cta inline-flex items-center gap-2 text-white font-bold px-7 py-3.5 rounded-xl"
                 >
                   {cta.label}
                   <ArrowRight className="w-4 h-4" />
@@ -89,7 +89,7 @@ export default function PageHero({
               {secondaryCta && (
                 <Link
                   href={secondaryCta.href}
-                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-7 py-3.5 rounded-xl transition-colors"
+                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-7 py-3.5 rounded-xl transition-all duration-200"
                 >
                   {secondaryCta.label}
                 </Link>

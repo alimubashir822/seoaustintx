@@ -36,7 +36,7 @@ export default function CaseStudiesPage() {
         />
 
         {/* Aggregate stats */}
-        <section className="bg-orange-500 py-12">
+        <section className="bg-growth py-12">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               {[
@@ -47,7 +47,7 @@ export default function CaseStudiesPage() {
               ].map((s) => (
                 <div key={s.label} className="text-center">
                   <div className="text-4xl font-bold text-white mb-1">{s.value}</div>
-                  <div className="text-sm text-orange-100">{s.label}</div>
+                  <div className="text-sm text-green-100">{s.label}</div>
                 </div>
               ))}
             </div>
@@ -111,7 +111,7 @@ export default function CaseStudiesPage() {
                 { step: "3", title: "Execute & Scale", desc: "We implement, track, and continuously optimize — reporting every metric that matters to your bottom line." },
               ].map((item) => (
                 <div key={item.step} className="bg-white rounded-2xl p-6 border border-gray-100">
-                  <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-white font-bold mb-4 mx-auto">
+                  <div className="w-10 h-10 bg-blue-700 rounded-xl flex items-center justify-center text-white font-bold mb-4 mx-auto">
                     {item.step}
                   </div>
                   <h3 className="text-slate-900 mb-2">{item.title}</h3>
@@ -121,7 +121,7 @@ export default function CaseStudiesPage() {
             </div>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-xl transition-colors"
+              className="btn-cta inline-flex items-center gap-2 text-white font-bold px-8 py-4 rounded-xl"
             >
               Get Your Free Audit <ArrowRight className="w-5 h-5" />
             </Link>

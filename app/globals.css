@@ -3,17 +3,18 @@
 :root {
   --background: #ffffff;
   --foreground: #0f172a;
-  --primary: #0f172a;
+  --blue-primary: #1d4ed8;
+  --blue-dark: #1e3a8a;
+  --blue-deeper: #172554;
   --accent: #f97316;
-  --accent-hover: #ea6c0a;
+  --accent-hover: #ea580c;
+  --green: #16a34a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
   --color-accent: var(--accent);
-  --color-accent-hover: var(--accent-hover);
 }
 
 @layer base {
@@ -47,10 +48,38 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Orange-to-red gradient for high-converting CTAs */
+.btn-cta {
+  background: linear-gradient(135deg, #f97316 0%, #ef4444 100%);
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.35);
+}
+.btn-cta:hover {
+  background: linear-gradient(135deg, #ea580c 0%, #dc2626 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(249, 115, 22, 0.5);
+}
+
+/* Blue trust gradient backgrounds */
+.bg-trust {
+  background: linear-gradient(135deg, #172554 0%, #1e3a8a 50%, #1e40af 100%);
+}
+
+/* Green growth gradient */
+.bg-growth {
+  background: linear-gradient(135deg, #14532d 0%, #15803d 50%, #16a34a 100%);
+}
+
 .gradient-text {
-  background: linear-gradient(135deg, var(--accent), #fb923c);
+  background: linear-gradient(135deg, #f97316, #ef4444);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
+.gradient-text-blue {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

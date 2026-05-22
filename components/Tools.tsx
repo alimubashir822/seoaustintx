@@ -7,10 +7,10 @@ const tools = [
 
 export default function Tools() {
   return (
-    <section className="py-16 bg-white border-t border-gray-100">
+    <section className="py-16 bg-white border-t border-blue-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
-          <p className="text-sm text-slate-500 uppercase tracking-widest font-semibold mb-2">
+          <p className="text-xs text-blue-600 uppercase tracking-widest font-bold mb-2">
             Powered by Industry-Leading Tools
           </p>
           <h3 className="text-slate-900">
@@ -22,7 +22,7 @@ export default function Tools() {
           {tools.map((tool) => (
             <div
               key={tool}
-              className="px-4 py-2 bg-slate-50 border border-slate-200 rounded-full text-sm font-medium text-slate-700 hover:border-orange-300 hover:bg-orange-50 hover:text-orange-700 transition-colors cursor-default"
+              className="px-4 py-2 bg-blue-50 border border-blue-100 rounded-full text-sm font-semibold text-blue-700 hover:bg-blue-700 hover:text-white hover:border-blue-700 transition-all duration-200 cursor-default"
             >
               {tool}
             </div>

@@ -75,7 +75,7 @@ export default function ServicesPage() {
         </section>
 
         {/* Why choose us */}
-        <section className="py-16 bg-slate-50">
+        <section className="py-16 bg-blue-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-slate-900 mb-4">Why Austin Businesses Choose Us</h2>
             <p className="text-slate-600 max-w-2xl mx-auto mb-12">We don&apos;t just run SEO campaigns — we become your growth partner with transparent reporting and a guarantee that puts our money where our mouth is.</p>
@@ -96,13 +96,14 @@ export default function ServicesPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-16 bg-orange-500">
-          <div className="max-w-4xl mx-auto px-4 text-center text-white">
-            <h2 className="mb-4">Ready to Get Started?</h2>
-            <p className="text-orange-100 mb-8 text-lg">Book your free strategy call and we&apos;ll show you exactly which services will move the needle for your business.</p>
+        <section className="py-16 bg-trust relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="relative max-w-4xl mx-auto px-4 text-center text-white">
+            <h2 className="mb-4 text-white">Ready to Get Started?</h2>
+            <p className="text-blue-100 mb-8 text-lg">Book your free strategy call and we&apos;ll show you exactly which services will move the needle for your business.</p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-white text-orange-600 font-bold px-8 py-4 rounded-xl hover:bg-orange-50 transition-colors shadow-lg"
+              className="btn-cta inline-flex items-center gap-2 text-white font-bold px-8 py-4 rounded-xl"
             >
               Book Free Strategy Call <ArrowRight className="w-5 h-5" />
             </Link>

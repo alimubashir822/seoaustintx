@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
-    q: "What makes LocalMighty different from other SEO agencies?",
+    q: "What makes SEO Austin TX different from other SEO agencies?",
     a: "We combine deep local SEO expertise with next-gen AI search optimization. While other agencies focus only on Google, we get you visible on ChatGPT, Perplexity, Gemini, and Google AI Overviews — where more and more local searches are happening. Plus, we back our work with a 60-day performance guarantee.",
   },
   {
@@ -42,15 +42,11 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-24 bg-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
-          <span className="inline-block text-orange-500 text-sm font-semibold uppercase tracking-widest mb-3">
-            FAQ
-          </span>
-          <h2 className="text-slate-900 mb-4">
-            Frequently Asked Questions
-          </h2>
+          <span className="inline-block text-blue-700 text-sm font-bold uppercase tracking-widest mb-3 bg-blue-50 px-4 py-1.5 rounded-full">FAQ</span>
+          <h2 className="text-slate-900 mb-4">Frequently Asked Questions</h2>
           <p className="text-lg text-slate-600">
             Everything you need to know before getting started.
           </p>
@@ -60,22 +56,30 @@ export default function FAQ() {
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className="border border-gray-200 rounded-2xl overflow-hidden"
+              className={`border rounded-2xl overflow-hidden transition-all duration-200 ${
+                openIndex === index
+                  ? "border-blue-300 shadow-md shadow-blue-900/8"
+                  : "border-gray-200 hover:border-blue-200"
+              }`}
             >
               <button
-                className="w-full flex items-center justify-between gap-4 px-6 py-4 text-left hover:bg-slate-50 transition-colors"
+                className={`w-full flex items-center justify-between gap-4 px-6 py-4 text-left transition-colors ${
+                  openIndex === index ? "bg-blue-50" : "hover:bg-slate-50"
+                }`}
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
                 aria-expanded={openIndex === index}
               >
-                <span className="font-semibold text-slate-900 text-sm sm:text-base">{faq.q}</span>
+                <span className={`font-semibold text-sm sm:text-base ${openIndex === index ? "text-blue-700" : "text-slate-900"}`}>
+                  {faq.q}
+                </span>
                 <ChevronDown
-                  className={`w-5 h-5 text-slate-400 flex-shrink-0 transition-transform duration-200 ${
-                    openIndex === index ? "rotate-180 text-orange-500" : ""
+                  className={`w-5 h-5 flex-shrink-0 transition-transform duration-200 ${
+                    openIndex === index ? "rotate-180 text-blue-600" : "text-slate-400"
                   }`}
                 />
               </button>
               {openIndex === index && (
-                <div className="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-gray-100 pt-4">
+                <div className="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-blue-100 pt-4 bg-blue-50/50">
                   {faq.a}
                 </div>
               )}

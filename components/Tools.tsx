@@ -13,7 +13,7 @@ export default function Tools() {
           <p className="text-sm text-slate-500 uppercase tracking-widest font-semibold mb-2">
             Powered by Industry-Leading Tools
           </p>
-          <h3 className="text-xl font-bold text-slate-900">
+          <h3 className="text-slate-900">
             16+ Premium SEO Tools in Our Stack
           </h3>
         </div>

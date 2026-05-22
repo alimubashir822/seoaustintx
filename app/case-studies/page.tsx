@@ -102,7 +102,7 @@ export default function CaseStudiesPage() {
         {/* Process section */}
         <section className="py-20 bg-slate-50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4">How We Deliver These Results</h2>
+            <h2 className="text-slate-900 mb-4">How We Deliver These Results</h2>
             <p className="text-slate-600 mb-12">Every result you see above followed the same proven process — custom-tailored to the business and industry, but built on a consistent foundation.</p>
             <div className="grid sm:grid-cols-3 gap-6 mb-12">
               {[
@@ -114,7 +114,7 @@ export default function CaseStudiesPage() {
                   <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-white font-bold mb-4 mx-auto">
                     {item.step}
                   </div>
-                  <h3 className="font-bold text-slate-900 mb-2">{item.title}</h3>
+                  <h3 className="text-slate-900 mb-2">{item.title}</h3>
                   <p className="text-sm text-slate-600">{item.desc}</p>
                 </div>
               ))}
@@ -131,7 +131,7 @@ export default function CaseStudiesPage() {
         {/* Testimonials snippet */}
         <section className="py-16 bg-slate-900 text-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-bold mb-4">What Our Clients Say</h2>
+            <h2 className="mb-4">What Our Clients Say</h2>
             <p className="text-slate-300 mb-10">Join 500+ Austin businesses that trust SEO Austin TX with their local search growth.</p>
             <div className="grid sm:grid-cols-3 gap-6">
               {[

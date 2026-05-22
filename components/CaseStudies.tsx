@@ -16,7 +16,7 @@ export default function CaseStudies() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
           <span className="inline-block text-orange-500 text-sm font-semibold uppercase tracking-widest mb-3">Real Results</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Proven Results Across Every Industry</h2>
+          <h2 className="text-slate-900 mb-4">Proven Results Across Every Industry</h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             We let the numbers speak. Here&apos;s what we&apos;ve achieved for Austin businesses just like yours.
           </p>

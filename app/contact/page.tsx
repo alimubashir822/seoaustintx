@@ -64,7 +64,7 @@ export default function ContactPage() {
         <section className="py-20 bg-slate-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-slate-900 mb-4">What to Expect on Your Strategy Call</h2>
+              <h2 className="text-slate-900 mb-4">What to Expect on Your Strategy Call</h2>
               <p className="text-slate-600 max-w-2xl mx-auto">Our free strategy calls are working sessions — not sales pitches. Here&apos;s exactly what we cover.</p>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -78,7 +78,7 @@ export default function ContactPage() {
                   <div className="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-white font-bold mb-4">
                     {item.step}
                   </div>
-                  <h3 className="font-bold text-slate-900 mb-2">{item.title}</h3>
+                  <h3 className="text-slate-900 mb-2">{item.title}</h3>
                   <p className="text-sm text-slate-600">{item.desc}</p>
                 </div>
               ))}
@@ -89,7 +89,7 @@ export default function ContactPage() {
         {/* Guarantees */}
         <section className="py-16 bg-white border-t border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-2xl font-bold text-slate-900 mb-8">Our Commitments to You</h2>
+            <h2 className="text-slate-900 mb-8">Our Commitments to You</h2>
             <div className="grid sm:grid-cols-3 gap-4">
               {[
                 "Free 30-minute strategy call — no obligation",

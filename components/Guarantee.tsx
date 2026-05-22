@@ -11,7 +11,7 @@ export default function Guarantee() {
             Our Performance Guarantee
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
+          <h2 className="mb-6">
             We&apos;re So Confident, We Back It With a{" "}
             <span className="text-orange-500">60-Day Guarantee</span>
           </h2>
@@ -44,7 +44,7 @@ export default function Guarantee() {
                   <div className="w-10 h-10 bg-orange-500/20 rounded-xl flex items-center justify-center mb-4">
                     <Icon className="w-5 h-5 text-orange-500" />
                   </div>
-                  <h3 className="font-bold text-white mb-2">{item.title}</h3>
+                  <h3 className="text-white mb-2">{item.title}</h3>
                   <p className="text-sm text-slate-400">{item.desc}</p>
                 </div>
               );

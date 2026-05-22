@@ -49,7 +49,7 @@ export default function BlogPage() {
                   <span className={`inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4 ${categoryColors[featured.category] ?? "bg-gray-100 text-gray-700"}`}>
                     {featured.category}
                   </span>
-                  <h2 className="text-2xl font-bold text-white mb-3 leading-snug">{featured.title}</h2>
+                  <h2 className="text-white mb-3 leading-snug">{featured.title}</h2>
                   <p className="text-slate-400 text-sm mb-5">{featured.excerpt}</p>
                   <div className="flex items-center gap-4 mb-6">
                     <span className="flex items-center gap-1.5 text-xs text-slate-500">
@@ -69,7 +69,7 @@ export default function BlogPage() {
 
             {/* Rest of posts grid */}
             <div>
-              <h2 className="text-2xl font-bold text-slate-900 mb-8">All Articles</h2>
+              <h2 className="text-slate-900 mb-8">All Articles</h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
                 {rest.map((post) => (
                   <article
@@ -82,7 +82,7 @@ export default function BlogPage() {
                       </span>
                     </div>
                     <div className="p-5">
-                      <h3 className="font-bold text-slate-900 text-base leading-snug mb-2 group-hover:text-orange-500 transition-colors">
+                      <h3 className="text-slate-900 leading-snug mb-2 group-hover:text-orange-500 transition-colors">
                         {post.title}
                       </h3>
                       <p className="text-sm text-slate-600 leading-relaxed mb-4">{post.excerpt}</p>
@@ -111,7 +111,7 @@ export default function BlogPage() {
         {/* Newsletter CTA */}
         <section className="py-16 bg-slate-50 border-t border-gray-100">
           <div className="max-w-2xl mx-auto px-4 text-center">
-            <h2 className="text-2xl font-bold text-slate-900 mb-3">Get Austin SEO Tips in Your Inbox</h2>
+            <h2 className="text-slate-900 mb-3">Get Austin SEO Tips in Your Inbox</h2>
             <p className="text-slate-600 mb-6">Join 2,000+ Austin business owners who get our weekly local SEO tips, algorithm updates, and growth strategies.</p>
             <NewsletterForm />
             <p className="text-xs text-slate-400 mt-3">No spam. Unsubscribe anytime.</p>

@@ -51,7 +51,7 @@ export default function ServicesPage() {
                     <div className={`w-14 h-14 ${colors.bg} rounded-2xl flex items-center justify-center mb-5 group-hover:bg-orange-500 transition-colors`}>
                       <Icon className={`w-7 h-7 ${colors.icon} group-hover:text-white transition-colors`} />
                     </div>
-                    <h2 className="text-xl font-bold text-slate-900 mb-3">{service.title}</h2>
+                    <h3 className="text-slate-900 mb-3">{service.title}</h3>
                     <p className="text-slate-600 text-sm leading-relaxed mb-5">{service.shortDesc}</p>
                     <ul className="space-y-2 mb-6">
                       {service.benefits.slice(0, 3).map((b) => (
@@ -77,7 +77,7 @@ export default function ServicesPage() {
         {/* Why choose us */}
         <section className="py-16 bg-slate-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4">Why Austin Businesses Choose Us</h2>
+            <h2 className="text-slate-900 mb-4">Why Austin Businesses Choose Us</h2>
             <p className="text-slate-600 max-w-2xl mx-auto mb-12">We don&apos;t just run SEO campaigns — we become your growth partner with transparent reporting and a guarantee that puts our money where our mouth is.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
@@ -87,7 +87,7 @@ export default function ServicesPage() {
                 { label: "Austin-Focused", desc: "We know Austin's local market inside and out." },
               ].map((item) => (
                 <div key={item.label} className="bg-white rounded-2xl p-6 border border-gray-100">
-                  <h3 className="font-bold text-slate-900 mb-2">{item.label}</h3>
+                  <h3 className="text-slate-900 mb-2">{item.label}</h3>
                   <p className="text-sm text-slate-600">{item.desc}</p>
                 </div>
               ))}
@@ -98,7 +98,7 @@ export default function ServicesPage() {
         {/* CTA */}
         <section className="py-16 bg-orange-500">
           <div className="max-w-4xl mx-auto px-4 text-center text-white">
-            <h2 className="text-3xl font-bold mb-4">Ready to Get Started?</h2>
+            <h2 className="mb-4">Ready to Get Started?</h2>
             <p className="text-orange-100 mb-8 text-lg">Book your free strategy call and we&apos;ll show you exactly which services will move the needle for your business.</p>
             <Link
               href="/contact"

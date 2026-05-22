@@ -69,7 +69,7 @@ export default function PageHero({
             </div>
           )}
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-5">
+          <h1 className="mb-5">
             {renderHeadline()}
           </h1>
 

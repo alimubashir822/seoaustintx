@@ -17,7 +17,7 @@ export default function Blog() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
           <span className="inline-block text-orange-500 text-sm font-semibold uppercase tracking-widest mb-3">Expert Insights</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Local SEO Resources & Guides</h2>
+          <h2 className="text-slate-900 mb-4">Local SEO Resources & Guides</h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Stay ahead of the competition with our latest strategies, guides, and Austin SEO insights.
           </p>
@@ -35,7 +35,7 @@ export default function Blog() {
                 </span>
               </div>
               <div className="p-5">
-                <h3 className="font-bold text-slate-900 text-base leading-snug mb-2 group-hover:text-orange-500 transition-colors">
+                <h3 className="text-slate-900 leading-snug mb-2 group-hover:text-orange-500 transition-colors">
                   {post.title}
                 </h3>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">{post.excerpt}</p>

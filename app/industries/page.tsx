@@ -137,7 +137,7 @@ export default function IndustriesPage() {
                   <div className="lg:w-80 flex-shrink-0">
                     <div className="bg-slate-900 text-white rounded-3xl p-8">
                       <div className="text-5xl mb-4">{ind.emoji}</div>
-                      <h3 className="text-xl font-bold mb-2">{ind.name}</h3>
+                      <h3 className="mb-2">{ind.name}</h3>
                       <p className="text-slate-400 text-sm mb-6">{ind.headline}</p>
                       <div className="bg-orange-500/20 border border-orange-500/30 rounded-xl p-4">
                         <div className="text-orange-400 text-xs font-semibold uppercase tracking-widest mb-1">Client Result</div>
@@ -148,7 +148,7 @@ export default function IndustriesPage() {
 
                   {/* Content side */}
                   <div className="flex-1">
-                    <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">{ind.headline}</h2>
+                    <h2 className="text-slate-900 mb-4">{ind.headline}</h2>
                     <p className="text-slate-600 leading-relaxed mb-6">{ind.desc}</p>
                     <div className="mb-6">
                       <p className="text-sm font-semibold text-slate-700 mb-3 uppercase tracking-wider">Key Services for {ind.name}:</p>
@@ -177,7 +177,7 @@ export default function IndustriesPage() {
         {/* CTA */}
         <section className="py-16 bg-slate-900 text-white">
           <div className="max-w-4xl mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold mb-4">Don&apos;t See Your Industry?</h2>
+            <h2 className="mb-4">Don&apos;t See Your Industry?</h2>
             <p className="text-slate-300 mb-8 text-lg">We likely serve it. Our SEO strategies adapt to any local service business. Book a call and let&apos;s talk about your specific market.</p>
             <Link
               href="/contact"

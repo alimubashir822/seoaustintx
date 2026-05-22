@@ -59,7 +59,7 @@ export default function Testimonials() {
           <span className="inline-block text-orange-500 text-sm font-semibold uppercase tracking-widest mb-3">
             Client Success Stories
           </span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
+          <h2 className="text-slate-900 mb-4">
             What Our Clients Say
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">

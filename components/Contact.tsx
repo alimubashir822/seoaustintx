@@ -19,7 +19,7 @@ export default function Contact() {
           {/* Left column */}
           <div>
             <span className="inline-block text-orange-400 text-sm font-semibold uppercase tracking-widest mb-3">Get Started</span>
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready to Dominate Austin Local Search?</h2>
+            <h2 className="mb-4">Ready to Dominate Austin Local Search?</h2>
             <p className="text-lg text-slate-300 mb-8">
               Book a free strategy call and we&apos;ll show you exactly where you&apos;re leaving leads on the table — and how to capture them.
             </p>
@@ -60,14 +60,14 @@ export default function Contact() {
                 <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-3xl">✓</span>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">Message Sent!</h3>
+                <h3 className="text-slate-900 mb-2">Message Sent!</h3>
                 <p className="text-slate-600">
                   Thank you for reaching out. We&apos;ll contact you within 1 business day to schedule your free strategy call.
                 </p>
               </div>
             ) : (
               <>
-                <h3 className="text-xl font-bold mb-6">Book Your Free Strategy Call</h3>
+                <h3 className="mb-6">Book Your Free Strategy Call</h3>
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>

@@ -17,7 +17,7 @@ export default function Hero() {
           </div>
 
           {/* Headline */}
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+          <h1 className="mb-6">
             Austin Local SEO That{" "}
             <span className="text-orange-500">Actually</span>{" "}
             Drives Revenue

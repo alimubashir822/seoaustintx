@@ -18,7 +18,7 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
           <span className="inline-block text-orange-500 text-sm font-semibold uppercase tracking-widest mb-3">What We Do</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Full-Service Local SEO Solutions</h2>
+          <h2 className="text-slate-900 mb-4">Full-Service Local SEO Solutions</h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Everything Austin businesses need to dominate local search and convert visitors into loyal customers.
           </p>
@@ -36,7 +36,7 @@ export default function Services() {
                 <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-colors ${colors.bg}`}>
                   <Icon className={`w-6 h-6 transition-colors ${colors.icon}`} />
                 </div>
-                <h3 className="text-lg font-bold text-slate-900 mb-2">{service.title}</h3>
+                <h3 className="text-slate-900 mb-2">{service.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed mb-3">{service.shortDesc}</p>
                 <ul className="space-y-1.5 mb-4">
                   {service.benefits.slice(0, 2).map((b) => (

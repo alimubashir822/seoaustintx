@@ -7,7 +7,7 @@ export default function Industries() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
           <span className="inline-block text-orange-500 text-sm font-semibold uppercase tracking-widest mb-3">Industries We Serve</span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Specialized SEO for Your Industry</h2>
+          <h2 className="text-slate-900 mb-4">Specialized SEO for Your Industry</h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             We understand the unique challenges of local businesses across Austin&apos;s key industries — and we have the case studies to prove it.
           </p>
@@ -23,7 +23,7 @@ export default function Industries() {
                 <span>{industry.emoji}</span>
               </div>
               <div>
-                <h3 className="font-bold text-slate-900 mb-1">{industry.name}</h3>
+                <h3 className="text-slate-900 mb-1">{industry.name}</h3>
                 <p className="text-sm text-slate-600">{industry.desc}</p>
               </div>
             </div>
